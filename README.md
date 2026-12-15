@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.22（2026-12-15）｜探索阶段
+研究版本：V0.23（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -64,6 +64,8 @@
 - [TGA细分奖项新框架复盘](cases/tga-category-archetypes-six-dimensions-01.md)：60奖项记录去重52款，21+4原型及六维摘要。
 
 - [拥挤赛道创新研究01：肉鸽卡组构筑](research/crowded-genre-innovation-deckbuilders-01.md)：7个开发史案例及创新算子假说。
+
+- [拥挤赛道创新研究02](research/crowded-genre-innovation-deckbuilders-02.md)：骰子、弹珠、网格、合作四个补充案例，关注机制删减与复杂度预算。
 
 ## 原则
 
