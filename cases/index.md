@@ -38,3 +38,5 @@
 [TGA细分奖项新框架复盘](tga-category-archetypes-six-dimensions-01.md)：52款去重作品、六维摘要及活动/组织模块映射。
 
 [拥挤赛道创新研究：肉鸽卡组构筑](../research/crowded-genre-innovation-deckbuilders-01.md)：7个案例及开发过程来源。
+
+[拥挤赛道创新研究02](../research/crowded-genre-innovation-deckbuilders-02.md)：四个补充开发史案例及反事实。
