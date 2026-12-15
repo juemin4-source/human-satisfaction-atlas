@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.11（2026-12-15）｜探索阶段
+研究版本：V0.12（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -42,6 +42,8 @@
 - [48种核心玩法原型的行为词频](research/gameplay-behavior-frequency.md)：173次、120词，保留精确统计输入及原型反向索引。
 
 - [行为大逃杀01](research/behavior-battle-royale-01.md)：120词逐项消歧、分层与可逆映射。
+
+- [48种玩法原型复盘](cases/gameplay-archetypes-reanalysis-01.md)：暂停基元压缩，重审核心行为组合与关键耦合。
 
 ## 原则
 
