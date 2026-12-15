@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.17（2026-12-15）｜探索阶段
+研究版本：V0.18（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -54,6 +54,8 @@
 - [六维活动体验框架 V2.0](research/six-dimensional-framework-v2.md) · [六维活动编码卡](templates/six-dimensional-activity.md)：六个一级维度、19个暂定子字段，规则与价值分层，保留行为因果图。
 
 - [30款大众App六维编码](cases/popular-apps-six-dimensions-01.md)：30个代表活动，19字段、K/V及行为链；非安装率排名。
+
+- [18类系统基础应用六维编码](cases/system-apps-six-dimensions-01.md)：19字段、K/V与跨时间跨媒介活动连接。
 
 ## 原则
 
