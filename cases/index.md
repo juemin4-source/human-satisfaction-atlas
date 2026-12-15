@@ -36,3 +36,5 @@
 [跨载体活动原型综合](../research/cross-carrier-activity-archetypes-01.md)：85条案例的可追溯模块映射与分组计数。
 
 [TGA细分奖项新框架复盘](tga-category-archetypes-six-dimensions-01.md)：52款去重作品、六维摘要及活动/组织模块映射。
+
+[拥挤赛道创新研究：肉鸽卡组构筑](../research/crowded-genre-innovation-deckbuilders-01.md)：7个案例及开发过程来源。
