@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.7（2026-12-15）｜探索阶段
+研究版本：V0.8（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -32,6 +32,8 @@
 - [图式游戏第一轮](research/schema-play-01.md) · [儿童行为采样02](behaviors/child-play-sampling-02.md)：新增32条，儿童记录累计70条。
 
 - [历届TGA年度最佳游戏行为组合](cases/tga-goty-2014-2026.md)：13款游戏的行为循环与跨作品比较。
+
+- [TGA五类细分奖项比较](cases/tga-category-winners-2014-2026.md)：60条获奖记录与初步行为编码。
 
 ## 原则
 
