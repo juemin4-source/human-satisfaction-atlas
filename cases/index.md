@@ -34,3 +34,5 @@
 [现实活动六维编码](real-world-activities-six-dimensions-01.md)：24种非数字活动、19字段与跨载体最小对照。
 
 [跨载体活动原型综合](../research/cross-carrier-activity-archetypes-01.md)：85条案例的可追溯模块映射与分组计数。
+
+[TGA细分奖项新框架复盘](tga-category-archetypes-six-dimensions-01.md)：52款去重作品、六维摘要及活动/组织模块映射。
