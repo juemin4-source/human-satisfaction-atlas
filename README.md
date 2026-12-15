@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.3（2026-12-15）｜探索阶段
+研究版本：V0.4（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -24,6 +24,8 @@
 
 - [动物行为学第一轮研究](research/ethology-01.md)：四问、玩耍标准及8组案例。
 - [动物行为采样01](behaviors/animal-sampling-01.md)：24条跨物种观察记录，单独计数。
+
+- [跨物种行为谱比较](research/ethology-02.md) · [动物行为采样02](behaviors/animal-sampling-02.md)：新增 48 条，动物样本累计 72 条。
 
 ## 原则
 
