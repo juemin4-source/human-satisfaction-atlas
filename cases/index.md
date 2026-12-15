@@ -26,3 +26,5 @@
 [48种玩法原型复盘](gameplay-archetypes-reanalysis-01.md)：第一轮消歧后的核心组合、关键耦合与最小对照。
 
 [TGA年度游戏六维编码](tga-goty-six-dimensions-01.md)：13款GOTY的六维工作矩阵与频次。
+
+[大众App六维活动编码](popular-apps-six-dimensions-01.md)：海外与中国各15个活动，完整19字段、K/V和行为链。
