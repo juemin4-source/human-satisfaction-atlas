@@ -40,3 +40,5 @@
 [拥挤赛道创新研究：肉鸽卡组构筑](../research/crowded-genre-innovation-deckbuilders-01.md)：7个案例及开发过程来源。
 
 [拥挤赛道创新研究02](../research/crowded-genre-innovation-deckbuilders-02.md)：四个补充开发史案例及反事实。
+
+[拥挤赛道失败研究01](../research/crowded-genre-innovation-failures-01.md)：三份开发者复盘及失败指标区分。
