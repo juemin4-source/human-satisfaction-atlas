@@ -28,3 +28,5 @@
 [TGA年度游戏六维编码](tga-goty-six-dimensions-01.md)：13款GOTY的六维工作矩阵与频次。
 
 [大众App六维活动编码](popular-apps-six-dimensions-01.md)：海外与中国各15个活动，完整19字段、K/V和行为链。
+
+[系统基础应用六维活动编码](system-apps-six-dimensions-01.md)：18类基础工具的完整19字段及跨案例结构。
