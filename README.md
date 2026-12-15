@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.15（2026-12-15）｜探索阶段
+研究版本：V0.16（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -50,6 +50,8 @@
 - [12种深层玩法结构审查](research/gameplay-module-audit-01.md)：逐项最小对照、层级问题与遗漏方向；不改变M01–M12编号。
 
 - [TGA年度游戏六维编码](cases/tga-goty-six-dimensions-01.md)：13款作品的六维矩阵、频次及分类问题。
+
+- [六维活动体验框架 V2.0](research/six-dimensional-framework-v2.md) · [六维活动编码卡](templates/six-dimensional-activity.md)：六个一级维度、19个暂定子字段，规则与价值分层，保留行为因果图。
 
 ## 原则
 
