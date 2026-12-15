@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.14（2026-12-15）｜探索阶段
+研究版本：V0.15（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -48,6 +48,8 @@
 - [二阶玩法组合](research/second-order-gameplay-combinations.md)：以12种暂定深层结构为模块，研究组合之间的耦合。
 
 - [12种深层玩法结构审查](research/gameplay-module-audit-01.md)：逐项最小对照、层级问题与遗漏方向；不改变M01–M12编号。
+
+- [TGA年度游戏六维编码](cases/tga-goty-six-dimensions-01.md)：13款作品的六维矩阵、频次及分类问题。
 
 ## 原则
 
