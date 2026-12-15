@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.20（2026-12-15）｜探索阶段
+研究版本：V0.21（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -60,6 +60,8 @@
 - [24种现实活动六维编码](cases/real-world-activities-six-dimensions-01.md)：19字段、K/V、行为链及跨载体对照，补充维持、自主变化和具身体验。
 
 - [跨载体活动原型综合](research/cross-carrier-activity-archetypes-01.md)：85条案例映射至21个活动及4个组织候选模块，保留六维坐标与耦合边。
+
+- [TGA细分奖项新框架复盘](cases/tga-category-archetypes-six-dimensions-01.md)：60奖项记录去重52款，21+4原型及六维摘要。
 
 ## 原则
 
