@@ -32,3 +32,5 @@
 [系统基础应用六维活动编码](system-apps-six-dimensions-01.md)：18类基础工具的完整19字段及跨案例结构。
 
 [现实活动六维编码](real-world-activities-six-dimensions-01.md)：24种非数字活动、19字段与跨载体最小对照。
+
+[跨载体活动原型综合](../research/cross-carrier-activity-archetypes-01.md)：85条案例的可追溯模块映射与分组计数。
