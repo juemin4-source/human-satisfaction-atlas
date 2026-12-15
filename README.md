@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.4（2026-12-15）｜探索阶段
+研究版本：V0.5（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -26,6 +26,8 @@
 - [动物行为采样01](behaviors/animal-sampling-01.md)：24条跨物种观察记录，单独计数。
 
 - [跨物种行为谱比较](research/ethology-02.md) · [动物行为采样02](behaviors/animal-sampling-02.md)：新增 48 条，动物样本累计 72 条。
+
+- [儿童自发游戏第一轮](research/child-play-01.md) · [儿童行为采样01](behaviors/child-play-sampling-01.md)：38条独立编号样本。
 
 ## 原则
 
