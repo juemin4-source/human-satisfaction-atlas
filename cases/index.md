@@ -22,3 +22,5 @@
 [TGA五类细分奖项 2014–2026](tga-category-winners-2014-2026.md)：60条获奖记录、初步行为编码与对照案例。
 
 [核心玩法原型与收敛假说](../research/gameplay-archetypes.md)：48个暂定原型，待用于案例开放编码。
+
+[48种玩法原型复盘](gameplay-archetypes-reanalysis-01.md)：第一轮消歧后的核心组合、关键耦合与最小对照。
