@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.26（2026-12-15）｜探索阶段
+研究版本：V0.27（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -72,6 +72,8 @@
 - [王道第三人称动作游戏三表](cases/third-person-action-design-tables-01.md)：8款代表作品、25原型矩阵、战斗19字段与16条关键耦合。
 
 - [王道动作游戏成熟耦合库 V0.2](cases/third-person-action-couplings-02.md)：继承16条，新增24条机制记录、六维创新变量与断边对照。
+
+- [组合增殖型规则研究01](research/combinatorial-rule-systems-01.md)：5组公共规则案例、平衡反例与10类候选规则语法。
 
 ## 原则
 
