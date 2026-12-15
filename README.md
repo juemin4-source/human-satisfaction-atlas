@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.13（2026-12-15）｜探索阶段
+研究版本：V0.14（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -46,6 +46,8 @@
 - [48种玩法原型复盘](cases/gameplay-archetypes-reanalysis-01.md)：暂停基元压缩，重审核心行为组合与关键耦合。
 
 - [二阶玩法组合](research/second-order-gameplay-combinations.md)：以12种暂定深层结构为模块，研究组合之间的耦合。
+
+- [12种深层玩法结构审查](research/gameplay-module-audit-01.md)：逐项最小对照、层级问题与遗漏方向；不改变M01–M12编号。
 
 ## 原则
 
