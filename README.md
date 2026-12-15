@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.25（2026-12-15）｜探索阶段
+研究版本：V0.26（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -70,6 +70,8 @@
 - [拥挤赛道失败研究01](research/crowded-genre-innovation-failures-01.md)：Bramble Royale、Nybble、Inkbound的开发者复盘与反事实，区分整体销量和局部失误。
 
 - [王道第三人称动作游戏三表](cases/third-person-action-design-tables-01.md)：8款代表作品、25原型矩阵、战斗19字段与16条关键耦合。
+
+- [王道动作游戏成熟耦合库 V0.2](cases/third-person-action-couplings-02.md)：继承16条，新增24条机制记录、六维创新变量与断边对照。
 
 ## 原则
 
