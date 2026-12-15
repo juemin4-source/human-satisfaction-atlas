@@ -42,3 +42,5 @@
 [拥挤赛道创新研究02](../research/crowded-genre-innovation-deckbuilders-02.md)：四个补充开发史案例及反事实。
 
 [拥挤赛道失败研究01](../research/crowded-genre-innovation-failures-01.md)：三份开发者复盘及失败指标区分。
+
+[王道第三人称动作游戏三表](third-person-action-design-tables-01.md)：8款代表作品的原型、战斗六维及耦合关系。
