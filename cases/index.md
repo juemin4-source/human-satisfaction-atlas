@@ -50,3 +50,5 @@
 [组合增殖型规则研究01](../research/combinatorial-rule-systems-01.md)：公共规则与反应语法、历史平衡反例。
 
 [动作语法研究01](../research/action-grammar-01.md)：六组动作案例与规则操作候选。
+
+[空间语法研究01](../research/spatial-grammar-01.md)：六组案例、空间关系模型及对照。
