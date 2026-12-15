@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.1（2026-12-15）｜探索阶段
+研究版本：V0.2（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -18,6 +18,9 @@
 - [文献阅读队列](sources/index.md)：尚待精读，不视为已经证实词条的依据。
 - [技术变易研究](technology/index.md) · [创新实验库](experiments/index.md)。
 - [行为档案模板](templates/behavior.md) · [案例模板](templates/case.md) · [实验模板](templates/experiment.md)。
+
+- [第一轮广度采样](behaviors/sampling-01.md)：新增 116 条待消歧候选记录，不改变原表编号。
+- [采样来源](sources/sampling-01.md)：公开活动分类及文化实践目录。
 
 ## 原则
 
