@@ -24,3 +24,5 @@
 [核心玩法原型与收敛假说](../research/gameplay-archetypes.md)：48个暂定原型，待用于案例开放编码。
 
 [48种玩法原型复盘](gameplay-archetypes-reanalysis-01.md)：第一轮消歧后的核心组合、关键耦合与最小对照。
+
+[TGA年度游戏六维编码](tga-goty-six-dimensions-01.md)：13款GOTY的六维工作矩阵与频次。
