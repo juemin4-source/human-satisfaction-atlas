@@ -1,0 +1,16 @@
+# 文献阅读队列
+
+状态：待精读、待核验具体版本与原文定位。此表是检索种子，不是证据清单；不据此声称任何候选行为已被科学证明。
+
+| 优先级 | 研究者/方向 | 预期研究价值 |
+|---|---|---|
+| P0 | Niko Tinbergen, On aims and methods of ethology (1963) | 行为学四问，区分机制与演化解释 |
+| P0 | Jaak Panksepp, Affective Neuroscience (1998) | 基本情感系统与跨物种行为 |
+| P0 | Gordon M. Burghardt, The Genesis of Animal Play (2005) 及后续研究 | 玩耍如何脱离即时功能 |
+| P1 | Richard M. Ryan & Edward L. Deci, self-determination theory (2000) | 自主、胜任、关系与内在动机 |
+| P1 | Steven Reiss, 基本欲望理论（16种基本欲望） | 动机分类与罗盘比较 |
+| P1 | Kent Berridge 等，reward: liking, wanting, learning | 区分喜欢、想要、学习 |
+| P1 | Douglas Kenrick 等，fundamental motives | 演化动机和社会行为 |
+| P1 | Toward a Comprehensive Taxonomy of Human Motives（题名检索线索） | 比较已有动机分类，核验遗漏 |
+
+每篇精读记录：完整书目信息、可访问链接/DOI、研究方法、原文支持的结论、局限、与候选词条关系、反例与开放问题。引用原文不超出合理范围。
