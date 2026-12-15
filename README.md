@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.28（2026-12-15）｜探索阶段
+研究版本：V0.29（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -76,6 +76,8 @@
 - [组合增殖型规则研究01](research/combinatorial-rule-systems-01.md)：5组公共规则案例、平衡反例与10类候选规则语法。
 
 - [动作语法研究01](research/action-grammar-01.md)：六组动作游戏案例、十种候选规则操作与最小对照。
+
+- [空间语法研究01](research/spatial-grammar-01.md)：六组公开案例、空间规则候选与几何/可行性/代价/信息模型。
 
 ## 原则
 
