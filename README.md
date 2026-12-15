@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.9（2026-12-15）｜探索阶段
+研究版本：V0.10（2026-12-15）｜探索阶段
 
 ## 研究母题
 
@@ -36,6 +36,8 @@
 - [TGA五类细分奖项比较](cases/tga-category-winners-2014-2026.md)：60条获奖记录与初步行为编码。
 
 - [核心行为组合研究](research/core-behavior-combinations.md) · [组合案例卡](templates/combination.md)：研究重心转向行为之间的关系与核心性检验。
+
+- [48种核心玩法原型与收敛假说](research/gameplay-archetypes.md)：九个家族，暂定研究底稿及验证方法。
 
 ## 原则
 
