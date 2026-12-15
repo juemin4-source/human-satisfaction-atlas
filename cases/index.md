@@ -48,3 +48,5 @@
 [王道动作游戏成熟耦合库 V0.2](third-person-action-couplings-02.md)：40条机制案例、创新变量、反事实对照。
 
 [组合增殖型规则研究01](../research/combinatorial-rule-systems-01.md)：公共规则与反应语法、历史平衡反例。
+
+[动作语法研究01](../research/action-grammar-01.md)：六组动作案例与规则操作候选。
