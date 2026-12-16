@@ -6,7 +6,7 @@
 
 **当前问题 Q1**：有哪些可以复用的规则操作，使玩家在宏观玩法中产生非平凡的决策？已经存在怎样的系统分类？先吸收现成知识，再抽取最小算子；不先将六项候选硬定为完备分类。
 
-**已完成：GD01 第一轮主题精读**，[2003 原论文与 Trade-Offs 直接关系编码笔记](gd01-reading-01.md)。下一篇 GD06（规则作用对象分类），再用 GD03/GD05 复核选择质量与生成方法；不递归遍历整个 GDP3。[研究续接记录](../../research/decision-generation-01.md)。
+**已完成：GD01 第一轮主题精读**，[2003 原论文与 Trade-Offs 直接关系编码笔记](gd01-reading-01.md)。已完成 [GD06 的规则作用对象精读](gd06-reading-01.md)，保留世界状态转移、信息、收益与可行行动的独立字段。下一篇 GD03/GD05，复核选择质量与生成方法；不递归遍历整个 GDP3。[研究续接记录](../../research/decision-generation-01.md)。
 
 ## 文献索引
 
@@ -19,7 +19,7 @@
 | [GD03](decision-structures.md#gd03-choice-poetics-2014) | Towards a Theory of Choice Poetics (2014) | 选择结构理论 | 初查 | P0 |
 | [GD04](decision-structures.md#gd04-choice-poetics-2018) | Choice Poetics by Example (2018) | 案例分析 | 初查 | P1 |
 | [GD05](decision-structures.md#gd05-dunyazad) | Dunyazad (2015/2016) | 约束生成、真人实验 | 初查 | P0 |
-| [GD06](formal-tools.md#gd06-iad) | Ostrom IAD (2011) | 规则作用对象分类 | 初查 | P0 |
+| [GD06](formal-tools.md#gd06-iad) | Ostrom IAD (2011) | 规则作用对象分类 | 主题精读01 | P0 |
 | [GD07](formal-tools.md#gd07-choice-architecture) | Choice Architecture Techniques (2016) | 实证干预分类综述 | 初查 | P1 |
 | [GD08](formal-tools.md#gd08-constraint-programming) | Conditional Time-Intervals / CP Optimizer (2008–2018) | 可计算约束语言 | 初查 | P1 |
 | [GD09](formal-tools.md#gd09-pddl21) | PDDL2.1 (2003) | 形式规划语言 | 初查 | P2 |

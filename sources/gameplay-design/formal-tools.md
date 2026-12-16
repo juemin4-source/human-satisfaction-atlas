@@ -4,6 +4,8 @@
 
 ## GD06 IAD
 
+**更新：** 已完成 [GD06 主题精读01：IAD七类规则、GDP交叉编码及动态状态接口](gd06-reading-01.md)，下方保留初查来源。
+
 Ostrom, E. (2011). *Background on the Institutional Analysis and Development Framework*. Policy Studies Journal, 39(1), 7–27. [DOI](https://doi.org/10.1111/j.1541-0072.2010.00394.x)｜[作者论文 Fig. 3](https://gpde.direito.ufmg.br/wp-content/uploads/2019/03/Ostrom-2011-Policy_Studies_Journal.pdf)｜[2009 诺奖讲座](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf)。
 
 - 分类依据不是穷举具体规则，而是规则作用的行动情境组件：参与边界、角色位置、行动选择、决策聚合、信息、成本收益、结果范围。
