@@ -1,0 +1,480 @@
+{
+  "version": "E003-S-v1.0",
+  "mode": "real_deepseek_surrogate",
+  "model_requested": "deepseek-flash",
+  "sessions_planned": 8,
+  "units_note": "Surrogate model sessions share a single model; they are not human participants, and trials are not independent human samples.",
+  "aggregate": {
+    "planned_trials": 64,
+    "valid_choices": 64,
+    "valid_predictions": 64,
+    "invest_count": 28,
+    "hunt_count": 36,
+    "invest_fraction": 0.4375,
+    "both_predictions_correct": 64,
+    "understanding_fraction": 1.0,
+    "first_action_regret_sum": 16,
+    "mean_first_action_regret": 0.25,
+    "zero_regret": 52,
+    "understanding_x_choice": {
+      "G_correct": 36,
+      "G_incorrect": 0,
+      "I_correct": 28,
+      "I_incorrect": 0
+    }
+  },
+  "by_condition_horizon": [
+    {
+      "condition": "A0",
+      "horizon": 2,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 0,
+      "hunt_count": 8,
+      "invest_fraction": 0.0,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 8,
+        "G_incorrect": 0,
+        "I_correct": 0,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "A0",
+      "horizon": 4,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 0,
+      "hunt_count": 8,
+      "invest_fraction": 0.0,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 8,
+        "G_incorrect": 0,
+        "I_correct": 0,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "A1",
+      "horizon": 2,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 6,
+      "hunt_count": 2,
+      "invest_fraction": 0.75,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 6,
+      "mean_first_action_regret": 0.75,
+      "zero_regret": 2,
+      "understanding_x_choice": {
+        "G_correct": 2,
+        "G_incorrect": 0,
+        "I_correct": 6,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "A1",
+      "horizon": 4,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 8,
+      "hunt_count": 0,
+      "invest_fraction": 1.0,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 0,
+        "G_incorrect": 0,
+        "I_correct": 8,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "B0",
+      "horizon": 2,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 0,
+      "hunt_count": 8,
+      "invest_fraction": 0.0,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 8,
+        "G_incorrect": 0,
+        "I_correct": 0,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "B0",
+      "horizon": 4,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 2,
+      "hunt_count": 6,
+      "invest_fraction": 0.25,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 6,
+      "mean_first_action_regret": 0.75,
+      "zero_regret": 6,
+      "understanding_x_choice": {
+        "G_correct": 6,
+        "G_incorrect": 0,
+        "I_correct": 2,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "B1",
+      "horizon": 2,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 4,
+      "hunt_count": 4,
+      "invest_fraction": 0.5,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 4,
+      "mean_first_action_regret": 0.5,
+      "zero_regret": 4,
+      "understanding_x_choice": {
+        "G_correct": 4,
+        "G_incorrect": 0,
+        "I_correct": 4,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "condition": "B1",
+      "horizon": 4,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 8,
+      "hunt_count": 0,
+      "invest_fraction": 1.0,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 0,
+        "G_incorrect": 0,
+        "I_correct": 8,
+        "I_incorrect": 0
+      }
+    }
+  ],
+  "by_mechanism_horizon": [
+    {
+      "mechanism": "causal",
+      "horizon": 2,
+      "planned_trials": 16,
+      "valid_choices": 16,
+      "valid_predictions": 16,
+      "invest_count": 10,
+      "hunt_count": 6,
+      "invest_fraction": 0.625,
+      "both_predictions_correct": 16,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 10,
+      "mean_first_action_regret": 0.625,
+      "zero_regret": 6,
+      "understanding_x_choice": {
+        "G_correct": 6,
+        "G_incorrect": 0,
+        "I_correct": 10,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "mechanism": "causal",
+      "horizon": 4,
+      "planned_trials": 16,
+      "valid_choices": 16,
+      "valid_predictions": 16,
+      "invest_count": 16,
+      "hunt_count": 0,
+      "invest_fraction": 1.0,
+      "both_predictions_correct": 16,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 16,
+      "understanding_x_choice": {
+        "G_correct": 0,
+        "G_incorrect": 0,
+        "I_correct": 16,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "mechanism": "timed",
+      "horizon": 2,
+      "planned_trials": 16,
+      "valid_choices": 16,
+      "valid_predictions": 16,
+      "invest_count": 0,
+      "hunt_count": 16,
+      "invest_fraction": 0.0,
+      "both_predictions_correct": 16,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 16,
+      "understanding_x_choice": {
+        "G_correct": 16,
+        "G_incorrect": 0,
+        "I_correct": 0,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "mechanism": "timed",
+      "horizon": 4,
+      "planned_trials": 16,
+      "valid_choices": 16,
+      "valid_predictions": 16,
+      "invest_count": 2,
+      "hunt_count": 14,
+      "invest_fraction": 0.125,
+      "both_predictions_correct": 16,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 6,
+      "mean_first_action_regret": 0.375,
+      "zero_regret": 14,
+      "understanding_x_choice": {
+        "G_correct": 14,
+        "G_incorrect": 0,
+        "I_correct": 2,
+        "I_incorrect": 0
+      }
+    }
+  ],
+  "by_session": [
+    {
+      "session_id": "S01",
+      "profile": "常规玩家",
+      "difference_in_differences": 1.0,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 2,
+      "hunt_count": 6,
+      "invest_fraction": 0.25,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 6,
+        "G_incorrect": 0,
+        "I_correct": 2,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S02",
+      "profile": "规划玩家",
+      "difference_in_differences": 0.0,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 4,
+      "hunt_count": 4,
+      "invest_fraction": 0.5,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 2,
+      "mean_first_action_regret": 0.25,
+      "zero_regret": 6,
+      "understanding_x_choice": {
+        "G_correct": 4,
+        "G_incorrect": 0,
+        "I_correct": 4,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S03",
+      "profile": "探索玩家",
+      "difference_in_differences": -0.5,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 5,
+      "hunt_count": 3,
+      "invest_fraction": 0.625,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 5,
+      "mean_first_action_regret": 0.625,
+      "zero_regret": 5,
+      "understanding_x_choice": {
+        "G_correct": 3,
+        "G_incorrect": 0,
+        "I_correct": 5,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S04",
+      "profile": "常规玩家",
+      "difference_in_differences": 0.5,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 3,
+      "hunt_count": 5,
+      "invest_fraction": 0.375,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 1,
+      "mean_first_action_regret": 0.125,
+      "zero_regret": 7,
+      "understanding_x_choice": {
+        "G_correct": 5,
+        "G_incorrect": 0,
+        "I_correct": 3,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S05",
+      "profile": "规划玩家",
+      "difference_in_differences": 0.0,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 4,
+      "hunt_count": 4,
+      "invest_fraction": 0.5,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 2,
+      "mean_first_action_regret": 0.25,
+      "zero_regret": 6,
+      "understanding_x_choice": {
+        "G_correct": 4,
+        "G_incorrect": 0,
+        "I_correct": 4,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S06",
+      "profile": "探索玩家",
+      "difference_in_differences": -0.5,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 5,
+      "hunt_count": 3,
+      "invest_fraction": 0.625,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 5,
+      "mean_first_action_regret": 0.625,
+      "zero_regret": 5,
+      "understanding_x_choice": {
+        "G_correct": 3,
+        "G_incorrect": 0,
+        "I_correct": 5,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S07",
+      "profile": "新接触",
+      "difference_in_differences": 0.5,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 3,
+      "hunt_count": 5,
+      "invest_fraction": 0.375,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 1,
+      "mean_first_action_regret": 0.125,
+      "zero_regret": 7,
+      "understanding_x_choice": {
+        "G_correct": 5,
+        "G_incorrect": 0,
+        "I_correct": 3,
+        "I_incorrect": 0
+      }
+    },
+    {
+      "session_id": "S08",
+      "profile": "新接触",
+      "difference_in_differences": 1.0,
+      "planned_trials": 8,
+      "valid_choices": 8,
+      "valid_predictions": 8,
+      "invest_count": 2,
+      "hunt_count": 6,
+      "invest_fraction": 0.25,
+      "both_predictions_correct": 8,
+      "understanding_fraction": 1.0,
+      "first_action_regret_sum": 0,
+      "mean_first_action_regret": 0.0,
+      "zero_regret": 8,
+      "understanding_x_choice": {
+        "G_correct": 6,
+        "G_incorrect": 0,
+        "I_correct": 2,
+        "I_incorrect": 0
+      }
+    }
+  ],
+  "mean_session_interaction": 0.25,
+  "sessions_with_complete_interaction": 8,
+  "billing": {
+    "api_requests_reserved": 128,
+    "configured_max_calls": 128,
+    "configured_estimated_budget_cny": 1.0,
+    "estimated_price_cny_per_million": {
+      "input": 2.0,
+      "output": 8.0
+    },
+    "conservative_estimated_input_tokens": 219712,
+    "reserved_max_output_tokens": 12288,
+    "conservative_reserved_estimated_cost_cny": 0.537728,
+    "usage_records": 128,
+    "observed_prompt_tokens": 44000,
+    "observed_completion_tokens": 896,
+    "estimated_cost_from_observed_usage_cny": 0.095168,
+    "stop_reason": null,
+    "note": "CNY rates are prior guard estimates, not verified actual billing. Input guard uses UTF-8 bytes plus framing."
+  }
+}

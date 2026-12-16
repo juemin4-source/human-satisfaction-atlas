@@ -1,0 +1,866 @@
+{
+  "protocol_version": "E003 protocol V1.0",
+  "implementation_version": "E003a 1.0",
+  "configurations": 192,
+  "passed_configurations": 192,
+  "cross_checked_suffix_states": 1008,
+  "enumerated_legal_trajectories": 2424,
+  "condition_summaries": {
+    "A0": {
+      "n": 48,
+      "passed": 48,
+      "gap_sum": 0,
+      "mean_gap": 0,
+      "legal_trace_count": 960,
+      "strict_invest": 0,
+      "strict_hunt": 48,
+      "ties": 0,
+      "depth_ladder": {
+        "1": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "2": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "3": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "4": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "random": {
+          "first_invest_count": 24,
+          "gain_sum": -212,
+          "mean_gain": -4.416666666666667
+        }
+      },
+      "by_H": {
+        "1": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "2": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "3": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "4": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        }
+      }
+    },
+    "A1": {
+      "n": 48,
+      "passed": 48,
+      "gap_sum": 113,
+      "mean_gap": 2.3541666666666665,
+      "legal_trace_count": 744,
+      "strict_invest": 27,
+      "strict_hunt": 16,
+      "ties": 5,
+      "depth_ladder": {
+        "1": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "2": {
+          "first_invest_count": 18,
+          "gain_sum": 90,
+          "mean_gain": 1.875
+        },
+        "3": {
+          "first_invest_count": 26,
+          "gain_sum": 112,
+          "mean_gain": 2.3333333333333335
+        },
+        "4": {
+          "first_invest_count": 27,
+          "gain_sum": 113,
+          "mean_gain": 2.3541666666666665
+        },
+        "random": {
+          "first_invest_count": 27,
+          "gain_sum": -79,
+          "mean_gain": -1.6458333333333333
+        }
+      },
+      "by_H": {
+        "1": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "2": {
+          "n": 12,
+          "strict_invest": 6,
+          "strict_hunt": 3,
+          "ties": 3,
+          "gap_sum": 10
+        },
+        "3": {
+          "n": 12,
+          "strict_invest": 10,
+          "strict_hunt": 1,
+          "ties": 1,
+          "gap_sum": 37
+        },
+        "4": {
+          "n": 12,
+          "strict_invest": 11,
+          "strict_hunt": 0,
+          "ties": 1,
+          "gap_sum": 66
+        }
+      }
+    },
+    "B0": {
+      "n": 48,
+      "passed": 48,
+      "gap_sum": 0,
+      "mean_gap": 0,
+      "legal_trace_count": 360,
+      "strict_invest": 0,
+      "strict_hunt": 48,
+      "ties": 0,
+      "depth_ladder": {
+        "1": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "2": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "3": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "4": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "random": {
+          "first_invest_count": 23,
+          "gain_sum": -216,
+          "mean_gain": -4.5
+        }
+      },
+      "by_H": {
+        "1": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "2": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "3": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "4": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        }
+      }
+    },
+    "B1": {
+      "n": 48,
+      "passed": 48,
+      "gap_sum": 113,
+      "mean_gap": 2.3541666666666665,
+      "legal_trace_count": 360,
+      "strict_invest": 27,
+      "strict_hunt": 16,
+      "ties": 5,
+      "depth_ladder": {
+        "1": {
+          "first_invest_count": 0,
+          "gain_sum": 0,
+          "mean_gain": 0
+        },
+        "2": {
+          "first_invest_count": 18,
+          "gain_sum": 90,
+          "mean_gain": 1.875
+        },
+        "3": {
+          "first_invest_count": 26,
+          "gain_sum": 112,
+          "mean_gain": 2.3333333333333335
+        },
+        "4": {
+          "first_invest_count": 27,
+          "gain_sum": 113,
+          "mean_gain": 2.3541666666666665
+        },
+        "random": {
+          "first_invest_count": 26,
+          "gain_sum": -46,
+          "mean_gain": -0.9583333333333334
+        }
+      },
+      "by_H": {
+        "1": {
+          "n": 12,
+          "strict_invest": 0,
+          "strict_hunt": 12,
+          "ties": 0,
+          "gap_sum": 0
+        },
+        "2": {
+          "n": 12,
+          "strict_invest": 6,
+          "strict_hunt": 3,
+          "ties": 3,
+          "gap_sum": 10
+        },
+        "3": {
+          "n": 12,
+          "strict_invest": 10,
+          "strict_hunt": 1,
+          "ties": 1,
+          "gap_sum": 37
+        },
+        "4": {
+          "n": 12,
+          "strict_invest": 11,
+          "strict_hunt": 0,
+          "ties": 1,
+          "gap_sum": 66
+        }
+      }
+    }
+  },
+  "aggregate_checks": [
+    {
+      "condition": "A0",
+      "counts_and_gap": [
+        0,
+        48,
+        0,
+        0
+      ],
+      "expected_counts_and_gap": [
+        0,
+        48,
+        0,
+        0
+      ],
+      "by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ]
+      ],
+      "expected_by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ]
+      ],
+      "depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "passes": true
+    },
+    {
+      "condition": "A1",
+      "counts_and_gap": [
+        27,
+        16,
+        5,
+        113
+      ],
+      "expected_counts_and_gap": [
+        27,
+        16,
+        5,
+        113
+      ],
+      "by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          3,
+          10
+        ],
+        [
+          10,
+          1,
+          1,
+          37
+        ],
+        [
+          11,
+          0,
+          1,
+          66
+        ]
+      ],
+      "expected_by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          3,
+          10
+        ],
+        [
+          10,
+          1,
+          1,
+          37
+        ],
+        [
+          11,
+          0,
+          1,
+          66
+        ]
+      ],
+      "depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          90
+        ],
+        [
+          26,
+          112
+        ],
+        [
+          27,
+          113
+        ]
+      ],
+      "expected_depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          90
+        ],
+        [
+          26,
+          112
+        ],
+        [
+          27,
+          113
+        ]
+      ],
+      "passes": true
+    },
+    {
+      "condition": "B0",
+      "counts_and_gap": [
+        0,
+        48,
+        0,
+        0
+      ],
+      "expected_counts_and_gap": [
+        0,
+        48,
+        0,
+        0
+      ],
+      "by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ]
+      ],
+      "expected_by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ]
+      ],
+      "depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "passes": true
+    },
+    {
+      "condition": "B1",
+      "counts_and_gap": [
+        27,
+        16,
+        5,
+        113
+      ],
+      "expected_counts_and_gap": [
+        27,
+        16,
+        5,
+        113
+      ],
+      "by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          3,
+          10
+        ],
+        [
+          10,
+          1,
+          1,
+          37
+        ],
+        [
+          11,
+          0,
+          1,
+          66
+        ]
+      ],
+      "expected_by_H": [
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          3,
+          10
+        ],
+        [
+          10,
+          1,
+          1,
+          37
+        ],
+        [
+          11,
+          0,
+          1,
+          66
+        ]
+      ],
+      "depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          90
+        ],
+        [
+          26,
+          112
+        ],
+        [
+          27,
+          113
+        ]
+      ],
+      "expected_depth_ladder": [
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          90
+        ],
+        [
+          26,
+          112
+        ],
+        [
+          27,
+          113
+        ]
+      ],
+      "passes": true
+    }
+  ],
+  "explicit_checks": [
+    {
+      "name": "A1-H2-d3-b4",
+      "observed": [
+        7,
+        1
+      ],
+      "expected": [
+        7,
+        1
+      ],
+      "passes": true
+    },
+    {
+      "name": "B1-H2-d1-b4",
+      "observed": [
+        9,
+        3
+      ],
+      "expected": [
+        9,
+        3
+      ],
+      "passes": true
+    },
+    {
+      "name": "A1-H1-d1-b4",
+      "observed": [
+        3,
+        0
+      ],
+      "expected": [
+        3,
+        0
+      ],
+      "passes": true
+    },
+    {
+      "name": "B1-H2-d1-b1",
+      "observed": [
+        6,
+        0
+      ],
+      "expected": [
+        6,
+        0
+      ],
+      "passes": true
+    },
+    {
+      "name": "A0: terminal",
+      "observed": {},
+      "expected": {},
+      "passes": true
+    },
+    {
+      "name": "A0: repeated INVEST remains one flag",
+      "observed": [
+        1,
+        true,
+        2
+      ],
+      "expected": [
+        1,
+        true,
+        2
+      ],
+      "passes": true
+    },
+    {
+      "name": "A0: inaccessible HIGH_ROUTE blocked",
+      "observed": false,
+      "expected": false,
+      "passes": true
+    },
+    {
+      "name": "A1: terminal",
+      "observed": {},
+      "expected": {},
+      "passes": true
+    },
+    {
+      "name": "A1: repeated INVEST remains one flag",
+      "observed": [
+        1,
+        true,
+        2
+      ],
+      "expected": [
+        1,
+        true,
+        2
+      ],
+      "passes": true
+    },
+    {
+      "name": "A1: inaccessible HIGH_ROUTE blocked",
+      "observed": false,
+      "expected": false,
+      "passes": true
+    },
+    {
+      "name": "B0: terminal",
+      "observed": {},
+      "expected": {},
+      "passes": true
+    },
+    {
+      "name": "B0: repeated INVEST remains one flag",
+      "observed": [
+        1,
+        true,
+        2
+      ],
+      "expected": [
+        1,
+        true,
+        2
+      ],
+      "passes": true
+    },
+    {
+      "name": "B0: inaccessible HIGH_ROUTE blocked",
+      "observed": false,
+      "expected": false,
+      "passes": true
+    },
+    {
+      "name": "B1: terminal",
+      "observed": {},
+      "expected": {},
+      "passes": true
+    },
+    {
+      "name": "B1: repeated INVEST remains one flag",
+      "observed": [
+        1,
+        true,
+        2
+      ],
+      "expected": [
+        1,
+        true,
+        2
+      ],
+      "passes": true
+    },
+    {
+      "name": "B1: inaccessible HIGH_ROUTE blocked",
+      "observed": false,
+      "expected": false,
+      "passes": true
+    },
+    {
+      "name": "A1: one-step investment delay costs b",
+      "observed": 3,
+      "expected": 3,
+      "passes": true
+    },
+    {
+      "name": "B1: one-step investment delay costs b",
+      "observed": 3,
+      "expected": 3,
+      "passes": true
+    }
+  ],
+  "failures": [],
+  "overall_pass": true,
+  "random_seed": 20261216,
+  "interpretation": "Deterministic implementation and analytic prediction are consistent iff overall_pass; not evidence of human behavior, enjoyment, or creativity."
+}
