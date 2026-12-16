@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.38（2026-12-16）｜探索阶段
+研究版本：V0.39（2026-12-16）｜探索阶段
 
 ## 研究母题
 
@@ -20,6 +20,7 @@
 - [宏观玩法生成矩阵 V0.1](research/gameplay-generation-matrix-v0.1.md) · [JSON](research/gameplay-generation-matrix-v0.1.json)：完成GD01/06/03/05核心内化，六关系×五字段、诊断层与5个手算微型示例；候选H，未验证趣味/创意。
 - [Q1 三项矩阵审计及V0.2架构草案](research/q1-matrix-audit.md)：17项目的性压力测试、关系层级重叠反例、32个单族规则程序实际运行。非完备性证明、非E004、未验证趣味。
 - [E003 宏观决策因果检验协议](experiments/e003-macro-feedback-protocol.md)：已锁定事前预测与对照。 [E003a 与 E003-S 实测结果](experiments/e003-results.md)：192 配置形式检验通过、DeepSeek 合成预跑已完成；真人验证尚未执行。
+- [E004 生成方法对照冻结方案](experiments/e004-frozen-plan.md) · [公开汇总](experiments/e004-results.md)：96个候选，矩阵+语法42/48 vs 常规37/48，+10.42百分点，未达到预设优势门槛。未测真人趣味与原创性。原始实验材料私存。
 - [技术变易研究](technology/index.md) · [创新实验库](experiments/index.md)。
 - [行为档案模板](templates/behavior.md) · [案例模板](templates/case.md) · [实验模板](templates/experiment.md)。
 
