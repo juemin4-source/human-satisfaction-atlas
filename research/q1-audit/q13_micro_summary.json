@@ -1,0 +1,24 @@
+{
+  "scope": "Exploratory single-family grammar demonstration; not E004",
+  "programs": 32,
+  "contexts": 384,
+  "crosschecked_cases": 768,
+  "passes": 12,
+  "T_and_L_counts": {
+    "T=True,L=False": 16,
+    "T=True,L=True": 12,
+    "T=False,L=False": 4
+  },
+  "no_cost_programs": 16,
+  "no_cost_passes": 0,
+  "cost_programs": 16,
+  "cost_passes": 12,
+  "distinct_score_only_signatures": 16,
+  "any_control_planning_gaps": 0,
+  "definitions": {
+    "T": "some context strictly prefers A, another strictly prefers B or E",
+    "L": "positive V* minus best immediate-greedy continuation in >=1 context",
+    "control": "remove A->q increment only, retain threshold, action gating, and reset",
+    "greedy_best": "give tie choices best achievable future value among immediate greedy policies at each step (conservative)"
+  }
+}

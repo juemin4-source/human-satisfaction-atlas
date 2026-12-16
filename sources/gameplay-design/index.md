@@ -33,6 +33,12 @@
 | [GD17](experience-and-practice.md#gd17-meaningful-choices) | Choosing to Help Monsters (2018) | 混合方法、玩家体验 | 初查 | P2 |
 | [GD18](experience-and-practice.md#gd18-narrative-choice) | Yin & Xiao (2022) | 探索性叙事选择研究 | 初查 | P2 |
 
+| [GD19](../../research/q1-matrix-audit.md) | Dormans 模型变换、任务空间语法及反馈（2010–2011） | 构造语法 | 定向摘要/原文片段 | P1 |
+| [GD20](../../research/q1-matrix-audit.md) | Sutton 等：Options (1999) | 时域抽象/复合行动 | 定向摘要 | P2 |
+| [GD21](../../research/q1-matrix-audit.md) | Roijers 等：Multi-Objective Sequential Decision-Making (2013) | 多目标序贯决策 | 定向摘要 | P2 |
+
+定向补读只针对Q1模型审计的实际缺口，详见[审计及原文入口](../../research/q1-matrix-audit.md)，不新增无界全文阅读任务。
+
 ## 维护约定
 
 - 每次新研究先查这里、总文献目录与相关研究笔记，避免重复检索；已有条目不重复编号。

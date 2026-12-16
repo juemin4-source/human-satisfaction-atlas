@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.37（2026-12-16）｜探索阶段
+研究版本：V0.38（2026-12-16）｜探索阶段
 
 ## 研究母题
 
@@ -16,8 +16,9 @@
 - [修复行为初步档案](behaviors/C05-restoration.md)：首个研究样本。
 - [行为组合与产品解剖](cases/index.md)：用于跨产品比较。
 - [文献阅读队列](sources/index.md)：尚待精读，不视为已经证实词条的依据。
-- [玩法生成与决策文献库](sources/gameplay-design/index.md) · [宏观玩法研究续接记录01](research/decision-generation-01.md)：18 个文献系列，保存原文入口、阅读状态、分类与实验方法的适用边界，以及当前 Q1 的有限精读路线。
+- [玩法生成与决策文献库](sources/gameplay-design/index.md) · [宏观玩法研究续接记录01](research/decision-generation-01.md)：21 个文献系列，保存原文入口、阅读状态、分类与实验方法的适用边界，以及当前 Q1 的有限精读路线。
 - [宏观玩法生成矩阵 V0.1](research/gameplay-generation-matrix-v0.1.md) · [JSON](research/gameplay-generation-matrix-v0.1.json)：完成GD01/06/03/05核心内化，六关系×五字段、诊断层与5个手算微型示例；候选H，未验证趣味/创意。
+- [Q1 三项矩阵审计及V0.2架构草案](research/q1-matrix-audit.md)：17项目的性压力测试、关系层级重叠反例、32个单族规则程序实际运行。非完备性证明、非E004、未验证趣味。
 - [E003 宏观决策因果检验协议](experiments/e003-macro-feedback-protocol.md)：已锁定事前预测与对照。 [E003a 与 E003-S 实测结果](experiments/e003-results.md)：192 配置形式检验通过、DeepSeek 合成预跑已完成；真人验证尚未执行。
 - [技术变易研究](technology/index.md) · [创新实验库](experiments/index.md)。
 - [行为档案模板](templates/behavior.md) · [案例模板](templates/case.md) · [实验模板](templates/experiment.md)。
