@@ -6,15 +6,15 @@
 
 **当前问题 Q1**：有哪些可以复用的规则操作，使玩家在宏观玩法中产生非平凡的决策？已经存在怎样的系统分类？先吸收现成知识，再抽取最小算子；不先将六项候选硬定为完备分类。
 
-**下一篇：GD01**，先读 2003 原论文与 GDP3 [Trade-Offs](https://gdp.cse.chalmers.se/index.php?title=Trade-Offs) 的定义、生成关系、调制关系；仅向其直接相关模式展开，不遍历整个数百项模式库。[研究续接记录](../../research/decision-generation-01.md)。
+**已完成：GD01 第一轮主题精读**，[2003 原论文与 Trade-Offs 直接关系编码笔记](gd01-reading-01.md)。下一篇 GD06（规则作用对象分类），再用 GD03/GD05 复核选择质量与生成方法；不递归遍历整个 GDP3。[研究续接记录](../../research/decision-generation-01.md)。
 
 ## 文献索引
 
-编号为本子库的稳定检索索引（GD），不是证据等级或原图谱正式编号。一个编号可容纳同一研究系列的论文、书目、代码与扩展。状态“初查”表示已经核对书目、摘要或可见相关原文章节；尚未完成按统一模板的全文精读。“方法已用”仅指在内部小型模拟中借鉴，不等于已复现论文完整结果。
+编号为本子库的稳定检索索引（GD），不是证据等级或原图谱正式编号。一个编号可容纳同一研究系列的论文、书目、代码与扩展。状态“初查”表示已经核对书目、摘要或可见相关原文章节；尚未完成按统一模板的全文精读。“主题精读01”指已完成明确范围的精读笔记，不等于读完该系列全部材料。“方法已用”仅指在内部小型模拟中借鉴，不等于已复现论文完整结果。
 
 | ID | 文献系列 | 方法/类型 | 状态 | 优先级 |
 |---|---|---|---|---|
-| [GD01](decision-structures.md#gd01-gameplay-design-patterns) | Game Design Patterns（2003/2004 及 GDP3） | 模式库、设计研究 | 初查 | P0 |
+| [GD01](decision-structures.md#gd01-gameplay-design-patterns) | Game Design Patterns（2003/2004 及 GDP3） | 模式库、设计研究 | 主题精读01 | P0 |
 | [GD02](decision-structures.md#gd02-goal-playable-concepts) | Goal Playable Concepts (2023) | 可玩设计知识原型 | 初查 | P1 |
 | [GD03](decision-structures.md#gd03-choice-poetics-2014) | Towards a Theory of Choice Poetics (2014) | 选择结构理论 | 初查 | P0 |
 | [GD04](decision-structures.md#gd04-choice-poetics-2018) | Choice Poetics by Example (2018) | 案例分析 | 初查 | P1 |

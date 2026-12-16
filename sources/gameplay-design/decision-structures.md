@@ -4,6 +4,8 @@
 
 ## GD01 Gameplay Design Patterns
 
+**更新：** 已完成[GD01 主题精读01：原论文方法与35+7+4条直接关系编码](gd01-reading-01.md)，保留以下初查索引供复查。
+
 - Björk, S., Lundgren, S., & Holopainen, J. (2003). *Game Design Patterns*. DiGRA 2003: Level Up. [原论文](https://doi.org/10.26503/dl.v2003i1.60)。
 - Björk, S., & Holopainen, J. (2004). *Patterns in Game Design*. Charles River Media, ISBN 1-58450-354-8. [作者机构书目](https://research.chalmers.se/en/publication/46805)。
 - [Gameplay Design Patterns 3.0](https://gdp.cse.chalmers.se/index.php?title=Category:Patterns)；Holopainen (2011), *Foundations of Gameplay*, 印刷页 43–44 [作者论文](https://www.diva-portal.org/smash/get/diva2%3A835337/FULLTEXT01.pdf#page=60)。
