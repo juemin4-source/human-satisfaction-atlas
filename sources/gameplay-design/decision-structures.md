@@ -35,6 +35,8 @@ Lyu, Z., Holopainen, J., & Björk, S. (2023). *Goal Playable Concepts: Coupling 
 
 ## GD03 Choice Poetics 2014
 
+**更新：** [GD03主题精读01、GD04定向补读及宏观诊断](gd03-reading-01.md)。
+
 Mawhorter, P., Mateas, M., Wardrip-Fruin, N., & Jhala, A. (2014). *Towards a Theory of Choice Poetics*. Foundations of Digital Games. [作者原文](https://www.cs.hmc.edu/~pmawhorter/research/papers/towards_a_theory_of_choice_poetics-Mawhorter_Mateas_Wardrip-Fruin_Jhala-2014.pdf)，§4.2 Choice Idioms。
 
 - 初步选择结构理论；八种典型结构包括两难、延迟后果、推理解谜、盲选、死路、伪选择、风味选择、实际上别无选择。
@@ -43,6 +45,8 @@ Mawhorter, P., Mateas, M., Wardrip-Fruin, N., & Jhala, A. (2014). *Towards a The
 - 精读：对每项 idiom 标注目标、信息、实际结果与感知结果；辨别策略选择、表现性选择与伪选择。
 
 ## GD04 Choice Poetics 2018
+
+**更新：** 已定向核阅四步分析及假设/支配案例，见[GD03笔记第4节](gd03-reading-01.md)（非完整精读）。
 
 Mawhorter, P., Zegura, C., Gray, A., Jhala, A., Mateas, M., & Wardrip-Fruin, N. (2018). *Choice Poetics by Example*. Arts, 7(3), 47. [DOI/全文](https://doi.org/10.3390/arts7030047)。
 
