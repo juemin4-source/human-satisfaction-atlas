@@ -52,3 +52,11 @@
 [动作语法研究01](../research/action-grammar-01.md)：六组动作案例与规则操作候选。
 
 [空间语法研究01](../research/spatial-grammar-01.md)：六组案例、空间关系模型及对照。
+
+[玩家快感研究01](../research/player-satisfaction-01.md)：组合案例与体验事件分析。
+
+[雨中冒险2 Steam好评样本01](risk-of-rain-2-player-satisfaction-01.md)：12条玩家自述及H候选体验。
+
+[规则修改研究01](../research/trainer-rule-modification-01.md)：FLiNG公开规则改写功能与反事实。
+
+[《永蚀2》设计工作档案](../projects/yongshi-2.md)：当前设计方向，非已经验证的产品案例。
