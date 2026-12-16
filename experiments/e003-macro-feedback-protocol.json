@@ -1,0 +1,190 @@
+{
+  "id": "E003",
+  "version": "1.0",
+  "status": "DESIGN_ONLY_NOT_EXECUTED",
+  "date": "2026-12-16",
+  "hypotheses": {
+    "H1": "exact correspondence with analytical model; not independent evidence",
+    "H2": "human context adaptation under causal feedback vs exogenous timing",
+    "H3": "exploratory experience signal"
+  },
+  "simulation": {
+    "base_reward": 3,
+    "horizon": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "opportunity_cost": [
+      1,
+      2,
+      3
+    ],
+    "bonus": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "conditions": [
+      "A0_timed_unlock",
+      "A1_causal_unlock",
+      "B0_timed_ecology",
+      "B1_causal_ecology"
+    ],
+    "expected_configs": 192,
+    "tie_break": "HUNT",
+    "formula": "m=(H-1)*b-d; causal gap=max(0,m); control gap=0",
+    "expectations": {
+      "rows": [
+        {
+          "H": 1,
+          "invest": 0,
+          "hunt": 12,
+          "tie": 0,
+          "total": 12,
+          "sumG": 0
+        },
+        {
+          "H": 2,
+          "invest": 6,
+          "hunt": 3,
+          "tie": 3,
+          "total": 12,
+          "sumG": 10
+        },
+        {
+          "H": 3,
+          "invest": 10,
+          "hunt": 1,
+          "tie": 1,
+          "total": 12,
+          "sumG": 37
+        },
+        {
+          "H": 4,
+          "invest": 11,
+          "hunt": 0,
+          "tie": 1,
+          "total": 12,
+          "sumG": 66
+        }
+      ],
+      "total": {
+        "invest": 27,
+        "hunt": 16,
+        "tie": 5,
+        "total": 48,
+        "sumG": 113
+      }
+    },
+    "depth_expectations": [
+      {
+        "k": 1,
+        "plannedInvest": 0,
+        "sum": 0,
+        "mean": 0
+      },
+      {
+        "k": 2,
+        "plannedInvest": 18,
+        "sum": 90,
+        "mean": 1.875
+      },
+      {
+        "k": 3,
+        "plannedInvest": 26,
+        "sum": 112,
+        "mean": 2.3333333333333335
+      },
+      {
+        "k": 4,
+        "plannedInvest": 27,
+        "sum": 113,
+        "mean": 2.3541666666666665
+      }
+    ],
+    "validation": "all configurations, exact search and independent DP, no selected examples, no tolerance for integer values"
+  },
+  "player_study": {
+    "status": "planned",
+    "pilot_n": 4,
+    "valid_n": 24,
+    "recruitment_cap": 30,
+    "rounds_per_person": 16,
+    "horizons": [
+      2,
+      4
+    ],
+    "parameter_pairs": [
+      {
+        "d": 3,
+        "b": 2,
+        "short_m": -1,
+        "long_m": 3
+      },
+      {
+        "d": 2,
+        "b": 1,
+        "short_m": -1,
+        "long_m": 1
+      }
+    ],
+    "condition_orders": [
+      [
+        "A0",
+        "A1",
+        "B1",
+        "B0"
+      ],
+      [
+        "A1",
+        "B0",
+        "A0",
+        "B1"
+      ],
+      [
+        "B0",
+        "B1",
+        "A1",
+        "A0"
+      ],
+      [
+        "B1",
+        "A0",
+        "B0",
+        "A1"
+      ]
+    ],
+    "seed": 20261216,
+    "K": {
+      "causal_overall": 0.75,
+      "causal_each_family": 0.65,
+      "timed_overall": 0.75
+    },
+    "T": {
+      "estimand": "(causal_long-causal_short)-(timed_long-timed_short), mean across families and participants",
+      "minimum_practical_delta": 0.2,
+      "bootstrap_repetitions": 10000,
+      "ci": 0.95,
+      "requires_both_mechanism_positive": true,
+      "requires_ci_lower_gt_zero": true
+    },
+    "predicted_rates": {
+      "causal_long_min": 0.7,
+      "causal_short_max": 0.3,
+      "timed_each_max": 0.3,
+      "timed_abs_difference_max_exclusive": 0.1
+    },
+    "experience": {
+      "status": "exploratory",
+      "fun_and_agency_difference_min": 0.5,
+      "burden_increase_max": 1,
+      "voluntary_replay_causal_fraction_all_min": 0.6
+    },
+    "no_outcome_peeking": true
+  },
+  "subsequent_matrix_test": "E004 separate matched generation test, outline in protocol; not executable until locked",
+  "results": null
+}
