@@ -1,6 +1,6 @@
 # 人类满足行为图谱 · Human Satisfaction Atlas
 
-研究版本：V0.34（2026-12-16）｜探索阶段
+研究版本：V0.35（2026-12-16）｜探索阶段
 
 ## 研究母题
 
@@ -17,6 +17,7 @@
 - [行为组合与产品解剖](cases/index.md)：用于跨产品比较。
 - [文献阅读队列](sources/index.md)：尚待精读，不视为已经证实词条的依据。
 - [玩法生成与决策文献库](sources/gameplay-design/index.md) · [宏观玩法研究续接记录01](research/decision-generation-01.md)：18 个文献系列，保存原文入口、阅读状态、分类与实验方法的适用边界，以及当前 Q1 的有限精读路线。
+- [宏观玩法生成矩阵 V0.1](research/gameplay-generation-matrix-v0.1.md) · [JSON](research/gameplay-generation-matrix-v0.1.json)：完成GD01/06/03/05核心内化，六关系×五字段、诊断层与5个手算微型示例；候选H，未验证趣味/创意。
 - [技术变易研究](technology/index.md) · [创新实验库](experiments/index.md)。
 - [行为档案模板](templates/behavior.md) · [案例模板](templates/case.md) · [实验模板](templates/experiment.md)。
 

@@ -55,10 +55,12 @@ Mawhorter, P., Zegura, C., Gray, A., Jhala, A., Mateas, M., & Wardrip-Fruin, N. 
 
 ## GD05 Dunyazad
 
+**更新：** [GD05主题精读01（2015原文）](gd05-reading-01.md)。核实生成约束、79人/9例及20/25假设、5项未支持与失败诊断；2016论文暂留初查。
+
 - Mawhorter, P., Mateas, M., & Wardrip-Fruin, N. (2015). *Generating Relaxed, Obvious, and Dilemma Choices with Dunyazad*. AIIDE-15, 58–64. [AAAI 原文](https://cdn.aaai.org/ojs/12791/12791-52-16308-1-2-20201228.pdf)。
 - Mawhorter, P. A. (2016). *Artificial Intelligence as a Tool for Understanding Narrative Choices: A Choice-Point Generator and a Theory of Choice Poetics*. PhD dissertation, UC Santa Cruz. [大学论文库](https://escholarship.org/uc/item/1tn22145)。
 
-**方法**：用回答集编程（ASP）约束表达叙事情境、可选行动和目标关联后果，生成轻松、明显最佳、两难等结构。作者通过人类问卷检验生成是否达到预期，并使用失败结果反向修正理论。2015 实验筛选后 79 份有效回应，25 项具体假设中 20 项获支持；统计口径待精读复核。
+**方法**：用回答集编程（ASP）约束表达叙事情境、可选行动和目标关联后果，生成轻松、明显最佳、两难等结构。作者通过人类问卷检验生成是否达到预期，并使用失败结果反向修正理论。2015 实验筛选后 79 份有效回应，25 项具体假设中 20 项以作者未报告多重校正的显著性标准获支持；不是玩法生成成功率。
 
 **迁移与局限**：理论→可执行规则→生成→检验→修订，是直接相关的研究范式；叙事单次选择实验不能证明宏观玩法的乐趣、创新性或长期策略深度。精读时重点检查生成约束、样本/分组、预设指标、未支持的假设与相对价值判断。
 
